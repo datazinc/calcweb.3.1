@@ -152,6 +152,38 @@ body {
   background: #a0dcc0;
 }
 
+/* ── Ghost button ─────────────────────────────────────────── */
+.ghost-actions {
+  display: flex;
+  justify-content: center;
+  padding: 12px 16px 16px;
+  background: #ffffff;
+}
+
+.btn-ghost {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #6b3fa0;
+  background: transparent;
+  border: 2px solid #6b3fa0;
+  border-radius: 8px;
+  padding: 10px 32px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn-ghost:hover {
+  background: rgba(107, 63, 160, 0.08);
+  box-shadow: 0 2px 8px rgba(107, 63, 160, 0.15);
+}
+
+.btn-ghost:active {
+  background: rgba(107, 63, 160, 0.16);
+}
+
 /* ── Toast notification ───────────────────────────────────── */
 .toast {
   position: absolute;
