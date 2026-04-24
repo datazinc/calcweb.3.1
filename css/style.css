@@ -173,6 +173,24 @@ body {
   transform: translateX(-50%) translateY(0);
 }
 
+/* ── Site footer ──────────────────────────────────────────── */
+.site-footer {
+  text-align: center;
+  padding: 18px 12px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.site-footer a {
+  color: #6b3fa0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
 /* ── Responsive tweaks ────────────────────────────────────── */
 @media (max-width: 360px) {
   .btn {
