@@ -30,3 +30,7 @@ The link encodes the expression and result as URL query parameters (e.g., `?expr
 ## License
 
 MIT
+
+---
+
+© 2026 Datazinc. All rights reserved.
