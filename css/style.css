@@ -173,6 +173,14 @@ body {
   transform: translateX(-50%) translateY(0);
 }
 
+/* ── Copyright footer ─────────────────────────────────────── */
+.copyright {
+  text-align: center;
+  padding: 12px 0 4px;
+  font-size: 0.75rem;
+  color: #888;
+}
+
 /* ── Responsive tweaks ────────────────────────────────────── */
 @media (max-width: 360px) {
   .btn {
